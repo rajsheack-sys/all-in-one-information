@@ -1,0 +1,20 @@
+[
+  {"name": "BBC World", "category": "world", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+  {"name": "Al Jazeera", "category": "world", "url": "https://www.aljazeera.com/xml/rss/all.xml"},
+  {"name": "DW", "category": "world", "url": "https://rss.dw.com/rdf/rss-en-all"},
+  {"name": "BBC Asia", "category": "asia", "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml"},
+  {"name": "BBC Europe", "category": "europe", "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"},
+  {"name": "BBC Africa", "category": "africa", "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"},
+  {"name": "BBC Middle East", "category": "middleeast", "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"},
+  {"name": "BBC US & Canada", "category": "americas", "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"},
+  {"name": "BBC Latin America", "category": "americas", "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml"},
+  {"name": "The Hindu", "category": "india", "url": "https://www.thehindu.com/news/national/feeder/default.rss"},
+  {"name": "NDTV", "category": "india", "url": "https://feeds.feedburner.com/ndtvnews-top-stories"},
+  {"name": "Times of India", "category": "india", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"},
+  {"name": "The Hindu – Tamil Nadu", "category": "tamilnadu", "url": "https://www.thehindu.com/news/national/tamil-nadu/feeder/default.rss"},
+  {"name": "BBC தமிழ்", "category": "tamil", "url": "https://feeds.bbci.co.uk/tamil/rss.xml"},
+  {"name": "BBC Business", "category": "business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
+  {"name": "BBC Technology", "category": "tech", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
+  {"name": "BBC Science", "category": "science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
+  {"name": "BBC Sport", "category": "sports", "url": "https://feeds.bbci.co.uk/sport/rss.xml"}
+]

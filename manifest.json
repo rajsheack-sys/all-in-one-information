@@ -1,0 +1,16 @@
+{
+  "name": "All in One Information",
+  "short_name": "All in One",
+  "description": "உலகச் செய்திகள் ஒரே இடத்தில்",
+  "lang": "ta",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1a20",
+  "theme_color": "#0b6e6e",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
