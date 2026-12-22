@@ -1,6 +1,142 @@
 {
- "generated": "2026-12-22T20:32:22.843756+00:00",
+ "generated": "2026-12-22T21:25:46.571080+00:00",
  "items": [
+  {
+   "title": "Severe weather threatens busy US holiday travel",
+   "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+   "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+   "published": "2026-12-22T21:24:46+00:00",
+   "source": "BBC US & Canada",
+   "category": "americas"
+  },
+  {
+   "title": "Anderson celebrates birthday with win over Smith",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+   "published": "2026-12-22T21:15:27+00:00",
+   "source": "BBC Sport",
+   "category": "sports"
+  },
+  {
+   "title": "SpaceX makes rocket history with first-ever 'double catch' of Starship and booster",
+   "link": "https://timesofindia.indiatimes.com/world/us/spacex-makes-rocket-history-with-first-ever-double-catch-of-starship-and-booster/articleshow/136962717.cms",
+   "summary": "",
+   "published": "2026-12-22T21:12:28+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+   "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+   "summary": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
+   "published": "2026-12-22T21:09:30+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "published": "2026-12-22T21:08:21+00:00",
+   "source": "BBC World",
+   "category": "world"
+  },
+  {
+   "title": "Andhra Pradesh puts total voter count at 3.78 crore after SIR",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-puts-total-voter-count-at-378-crore-after-sir/article71845393.ece",
+   "summary": "Voters can verify their details online at ceoandhra.nic.in or voters.eci.gov.in, and eligible unregistered citizens may still apply during continuous updation",
+   "published": "2026-12-22T21:06:03+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+   "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+   "summary": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
+   "published": "2026-12-22T20:57:23+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+   "link": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+   "summary": "White communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
+   "published": "2026-12-22T20:57:10+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "NHRC junks ‘parents nod for Xmas’ order",
+   "link": "https://timesofindia.indiatimes.com/india/nhrc-junks-parents-nod-for-xmas-order/articleshow/136962651.cms",
+   "summary": "",
+   "published": "2026-12-22T20:43:11+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "Ireland's Sharpe appeals for return of stolen medals",
+   "link": "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Olympic cyclist Alice Sharpe says she feels \"devastated\" after her medals were stolen from her car and appeals for their return.",
+   "published": "2026-12-22T20:42:34+00:00",
+   "source": "BBC Sport",
+   "category": "sports"
+  },
+  {
+   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
+   "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
+   "published": "2026-12-22T20:41:00+00:00",
+   "source": "DW",
+   "category": "world"
+  },
+  {
+   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+   "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+   "published": "2026-12-22T20:38:00+00:00",
+   "source": "DW",
+   "category": "world"
+  },
+  {
+   "title": "Government summons Meta over takedown of FB, Insta posts",
+   "link": "https://timesofindia.indiatimes.com/india/government-summons-meta-over-takedown-of-fb-insta-posts/articleshow/136962572.cms",
+   "summary": "",
+   "published": "2026-12-22T20:37:27+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/a-militants-son-is-not-a-militant-omar-abdullah-on-separatists-kin-joining-mainstream/article71845933.ece",
+   "summary": "Mr. Abdullah’s statement came a day after Mehbooba Mufti appealed to the kin of separatist leaders like Mr. Geelani, Shabir Shah and Bilal Lone to join the PDP.",
+   "published": "2026-12-22T20:36:50+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Christmas comes early for Spain's El Gordo lottery winners",
+   "link": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
+   "summary": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
+   "published": "2026-12-22T20:34:00+00:00",
+   "source": "DW",
+   "category": "world"
+  },
+  {
+   "title": "Grandmother says she thought she signed a loan; court voids foreclosure sale",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-grandmother-says-she-signed-what-she-thought-was-a-30000-loan-note-but-actually-deeded-her-home-of-30-years-away-for-1-an-appeals-court-has-now-voided-the-466814-foreclosure-and-sheriffs-sale/articleshow/136918958.cms",
+   "summary": "A New Jersey appeals court erased Rosa Ortega’s foreclosure judgment after lenders omitted mandatory notice. Ortega says her grandson secured a deed by telling her she was signing a promissory note. Despite knowing her f…",
+   "published": "2026-12-22T20:30:00+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "20 years on, Supreme Court relief for man in gutka murder case",
+   "link": "https://timesofindia.indiatimes.com/india/20-years-on-supreme-court-relief-for-man-in-gutka-murder-case/articleshow/136962526.cms",
+   "summary": "",
+   "published": "2026-12-22T20:29:31+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
   {
    "title": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’",
    "link": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece",
@@ -16,6 +152,14 @@
    "published": "2026-12-22T20:27:58+00:00",
    "source": "The Hindu",
    "category": "india"
+  },
+  {
+   "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+   "summary": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
+   "published": "2026-12-22T20:27:52+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
   },
   {
    "title": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
@@ -34,10 +178,26 @@
    "category": "india"
   },
   {
+   "title": "Man unknowingly resold Rolls-Royce stolen in Canada; court orders refund",
+   "link": "https://timesofindia.indiatimes.com/world/middle-east/a-man-bought-a-rolls-royce-from-a-dubai-dealer-and-resold-it-not-knowing-it-was-stolen-in-canada-and-after-police-seized-it-a-court-ordered-him-to-refund-the-buyer-about-347000-while-he-still-chases-the-dealer/articleshow/136938205.cms",
+   "summary": "",
+   "published": "2026-12-22T20:25:00+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
    "title": "Of 38 judges in Supreme Court now, 9 may go on to be CJIs",
    "link": "https://timesofindia.indiatimes.com/india/of-38-judges-in-sc-now-9-may-go-on-to-be-cjis/articleshow/136962510.cms",
    "summary": "",
    "published": "2026-12-22T20:23:22+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "Psychology: Why wives may want time alone after a busy day",
+   "link": "https://timesofindia.indiatimes.com/life-style/people/psychology-says-wives-who-prefer-spending-time-alone-after-a-busy-day-may-not-be-unhappy-in-their-marriage-how-mental-fatigue-personal-space-and-emotional-recovery-influence-relationships/articleshow/136941758.cms",
+   "summary": "After a demanding day, time alone can help wives unwind without implying they are unhappy in their marriages. Research associates chosen solitude with lower stress and greater autonomy, whereas unwanted isolation can dee…",
+   "published": "2026-12-22T20:20:00+00:00",
    "source": "Times of India",
    "category": "india"
   },
@@ -66,6 +226,14 @@
    "category": "india"
   },
   {
+   "title": "GPS tracking reveals how endangered Hawaiian owls use urban areas at night",
+   "link": "https://timesofindia.indiatimes.com/science/wildlife/in-2021-researchers-fitted-five-endangered-hawaiian-pueo-owls-on-oahu-with-gps-trackers-more-than-3150-location-records-reveal-where-they-roost-by-day-and-how-they-use-urban-areas-at-night/articleshow/136949079.cms",
+   "summary": "",
+   "published": "2026-12-22T20:15:00+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
    "title": "SpaceX makes historic double catch of Starship rocket",
    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
@@ -74,20 +242,12 @@
    "category": "science"
   },
   {
-   "title": "Hood sees off Noppert again to reach third round",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
-   "summary": "Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round.",
-   "published": "2026-12-22T20:11:48+00:00",
-   "source": "BBC Sport",
-   "category": "sports"
-  },
-  {
    "title": "What we know about Ukraine's new ballistic missile",
    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
    "published": "2026-12-22T20:04:03+00:00",
-   "source": "BBC Europe",
-   "category": "europe"
+   "source": "BBC World",
+   "category": "world"
   },
   {
    "title": "Jawan killed, another wounded as avalanche hits Army post in Kupwara",
@@ -143,14 +303,6 @@
    "summary": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
    "published": "2026-12-22T19:57:51+00:00",
    "source": "Al Jazeera",
-   "category": "world"
-  },
-  {
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "published": "2026-12-22T19:51:49+00:00",
-   "source": "BBC World",
    "category": "world"
   },
   {
@@ -234,14 +386,6 @@
    "category": "world"
   },
   {
-   "title": "Wyoming ranchers faced forced easements for dam; judge dismisses lawsuit",
-   "link": "https://timesofindia.indiatimes.com/world/us/wyoming-ranchers-faced-forced-easements-for-a-planned-dam-but-a-judge-dismissed-the-water-districts-lawsuit-over-missed-legal-notices-while-a-state-panel-backed-another-49-6-million-for-the-project/articleshow/136894674.cms",
-   "summary": "A Wyoming judge dismissed the district’s condemnation case, ruling officials had failed to follow required procedures for securing easements across ranchland. The decision affects property owned by Diamond S Ranch and To…",
-   "published": "2026-12-22T19:30:00+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
    "title": "4 Workers Die Of Carbon Monoxide Poisoning At Steel Plant In West Bengal",
    "link": "https://www.ndtv.com/india-news/4-workers-die-of-carbon-monoxide-poisoning-at-steel-plant-in-west-bengal-12501344#publisher=newsstand",
    "summary": "The incident comes days after an explosion at the Chinakuri underground coal mine in the district, which has led to the death of at least 42 people.",
@@ -274,22 +418,6 @@
    "category": "world"
   },
   {
-   "title": "Houston couple created 115 acres of wetlands; now protect another 580 acres",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-houston-couple-who-spent-years-hunting-and-enjoying-the-katy-prairie-turned-115-acres-into-freshwater-wetlands-their-latest-conservation-effort-now-permanently-protects-another-580-acres-from-development/articleshow/136937530.cms",
-   "summary": "In Waller County, Texas, Brad and Stephanie Tucker have helped protect 580 acres of prairie and wetlands, expanding Katy Prairie Preserve and connecting conserved lands so wildlife can travel more freely. Restored freshw…",
-   "published": "2026-12-22T19:25:00+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "Psychology: Why some men get defensive when someone corrects them",
-   "link": "https://timesofindia.indiatimes.com/life-style/people/psychology-says-men-who-get-defensive-when-corrected-may-see-feedback-as-a-personal-attack-how-self-esteem-and-fear-of-failure-influence-reactions-to-criticism/articleshow/136925972.cms",
-   "summary": "For some men, criticism can feel like a verdict on who they are, triggering denial, arguments, or blame. Low self-esteem may turn mistakes into threats, while fear of failure fuels excuses and resistance. Masculine norms…",
-   "published": "2026-12-22T19:20:00+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
    "title": "Centre and Wildlife Board gives green signal to 2,000 MW Sharavathi Pumped Storage Project",
    "link": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
    "summary": "Officials in the department said that the project is expected to play a crucial role in meeting the State’s growing demand of electricity and Centre’s target of renewable energy sources.",
@@ -304,14 +432,6 @@
    "published": "2026-12-22T19:15:10+00:00",
    "source": "Al Jazeera",
    "category": "world"
-  },
-  {
-   "title": "Michigan couple accidentally bought $8,500 home; now consider demolition",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-michigan-couple-accidentally-buy-an-8500-house-at-a-tax-auction-without-seeing-it-inside-they-discover-a-damaged-roof-a-waterlogged-addition-and-a-massive-cleanup-that-leave-them-considering-demolition/articleshow/136946854.cms",
-   "summary": "",
-   "published": "2026-12-22T19:15:00+00:00",
-   "source": "Times of India",
-   "category": "india"
   },
   {
    "title": "'Will Be Both Mother, Father To The Girls': Delhi Crash Leaves Family Shattered",
@@ -698,28 +818,12 @@
    "category": "india"
   },
   {
-   "title": "Uttar Pradesh Assembly polls 2027: Congress, SP move closer to seat-sharing pact",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-assembly-polls-2027-priyanka-holds-talks-with-akhilesh-progress-made-towards-seat-sharing-deal/article71844128.ece",
-   "summary": "Congress stakes claims to 80-90 seats; Priyanka Gandhi hands over list of seats to Akhilesh Yadav; SP insists that selection of candidates is crucial to finalising the alliance",
-   "published": "2026-12-22T17:38:39+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
    "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
    "published": "2026-12-22T17:38:10+00:00",
    "source": "BBC World",
    "category": "world"
-  },
-  {
-   "title": "Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-headmasters-union-seeks-daily-wage-posts-to-replace-census-duty-absences/article71845765.ece",
-   "summary": "",
-   "published": "2026-12-22T17:37:41+00:00",
-   "source": "The Hindu",
-   "category": "india"
   },
   {
    "title": "Madras High Court strikes down BC reservation for Christian converts",
@@ -954,22 +1058,6 @@
    "category": "world"
   },
   {
-   "title": "'Yuvraj will breathe easy': Abhishek nearly matches Yuvi's feat with 32-run over",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/19-years-after-yuvraj-singhs-six-sixes-abhishek-sharma-comes-close-with-32-run-over-watch/articleshow/136956734.cms",
-   "summary": "Theekshana was brought into the attack in the second over but was hit for sixes off the first four deliveries before Abhishek struck boundaries off the final two balls to collect 32 runs from the over.",
-   "published": "2026-12-22T16:02:15+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "Arindam Bagchi appointed India's next High Commissioner to Sri Lanka",
-   "link": "https://timesofindia.indiatimes.com/india/1995-batch-ifs-officer-arindam-bagchi-appointed-indias-next-high-commissioner-to-sri-lanka/articleshow/136956888.cms",
-   "summary": "",
-   "published": "2026-12-22T16:00:54+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
    "title": "Wilting crop pushes farmer to take extreme step in Thanjavur district",
    "link": "https://www.thehindu.com/news/national/tamil-nadu/crop-failure-pushes-farmer-to-end-life-in-thanjavur-district/article71844036.ece",
    "summary": "Shanmugam’s death has triggered concern among farmers and in political circles over the deepening crisis in the Cauvery delta as the samba and thaladi paddy crops are withering owing to the scanty rainfall under the Nort…",
@@ -1000,6 +1088,14 @@
    "published": "2026-12-22T15:43:13+00:00",
    "source": "Times of India",
    "category": "india"
+  },
+  {
+   "title": "Rangers hit with ticket sanctions over fans' pyro use",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
+   "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
+   "published": "2026-12-22T15:42:35+00:00",
+   "source": "BBC Sport",
+   "category": "sports"
   },
   {
    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
@@ -1090,44 +1186,12 @@
    "category": "business"
   },
   {
-   "title": "Ola Electric told to deliver scooter or refund Rs 96,246 with 16.45% interest in Odisha",
-   "link": "https://timesofindia.indiatimes.com/city/bhubaneswar/scooter-marked-delivered-but-never-received-odisha-consumer-commission-orders-ola-electric-to-pay-rs-50000-compensation-and-rs-10000-litigation-cost-and-deliver-the-vehicle-within-a-month-or-refund-rs-96246-with-16-45-interest/articleshow/136954961.cms",
-   "summary": "An Odisha consumer commission has ordered Ola Electric to deliver an electric S1 Air scooter within a month or refund Rs 96,246 with 16.45% annual interest. The Sambalpur panel found deficiency in service and unfair trad…",
-   "published": "2026-12-22T15:00:00+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "Grieving families receive bodies of miners killed in India blast",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
-   "summary": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
-   "published": "2026-12-22T14:58:17+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
-  },
-  {
    "title": "Lakshadweep cargo row: Why Congress is protesting and what's at stake",
    "link": "https://timesofindia.indiatimes.com/india/lakshadweep-cargo-row-why-congress-is-protesting-and-whats-at-stake/articleshow/136955319.cms",
    "summary": "Congress and CPM challenged Lakshadweep cargo rules, saying restrictions disrupted supplies and overlooked islanders’ concerns. Officials rejected claims of a blanket ban, noting permits and deliveries continued under se…",
    "published": "2026-12-22T14:57:28+00:00",
    "source": "Times of India",
    "category": "india"
-  },
-  {
-   "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-   "link": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-   "summary": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
-   "published": "2026-12-22T14:54:23+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
-  },
-  {
-   "title": "Chilean police use water cannons against river pollution protesters",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
-   "summary": "",
-   "published": "2026-12-22T14:46:32+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
   },
   {
    "title": "Cuddalore Cyber Crime police recover ₹41.86 lakh from cyber fraudsters",
@@ -1167,14 +1231,6 @@
    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "published": "2026-12-22T14:38:28+00:00",
    "source": "BBC World",
-   "category": "world"
-  },
-  {
-   "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-   "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
-   "summary": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
-   "published": "2026-12-22T14:37:56+00:00",
-   "source": "Al Jazeera",
    "category": "world"
   },
   {
@@ -1234,14 +1290,6 @@
    "category": "sports"
   },
   {
-   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-   "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
-   "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
-   "published": "2026-12-22T13:58:00+00:00",
-   "source": "DW",
-   "category": "world"
-  },
-  {
    "title": "Tusker dies of electrocution in Gudalur",
    "link": "https://www.thehindu.com/news/cities/Coimbatore/tusker-dies-of-electrocution-in-gudalur/article71844427.ece",
    "summary": "",
@@ -1256,14 +1304,6 @@
    "published": "2026-12-22T13:46:38+00:00",
    "source": "The Hindu – Tamil Nadu",
    "category": "tamilnadu"
-  },
-  {
-   "title": "SP-Cong seat tussle sees familiar troubleshooter in action: Priyanka Gandhi Vadra",
-   "link": "https://timesofindia.indiatimes.com/india/sp-congress-seat-sharing-tussle-in-up-sees-a-familiar-troubleshooter-in-action-priyanka-gandhi-vadra/articleshow/136952196.cms",
-   "summary": "After weeks of deadlock over seat sharing for the 2027 Uttar Pradesh assembly elections, the SP and Congress appear close to reaching an agreement, with Priyanka Gandhi Vadra playing a key role. As the Congress struggles…",
-   "published": "2026-12-22T13:39:02+00:00",
-   "source": "Times of India",
-   "category": "india"
   },
   {
    "title": "Worker found murdered after allegedly tipping off police on drug sales in Villupuram; DYFI urges probe",
@@ -1658,14 +1698,6 @@
    "category": "tamilnadu"
   },
   {
-   "title": "India news: New orders bar foreigners from joining protests",
-   "link": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
-   "summary": "New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations.",
-   "published": "2026-12-22T07:08:00+00:00",
-   "source": "DW",
-   "category": "world"
-  },
-  {
    "title": "Kallakurichi sexual harassment case: Palaniswami calls TVK MLA’s arrest a victory for AIADMK’s sustained agitations",
    "link": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-calls-tvk-kallakurichi-mlas-arrest-a-victory-for-aiadmks-sustained-agitations/article71753633.ece",
    "summary": "",
@@ -1688,14 +1720,6 @@
    "published": "2026-12-22T06:55:26+00:00",
    "source": "BBC தமிழ்",
    "category": "tamil"
-  },
-  {
-   "title": "'I used to dread Christmas' - an athlete's experience of festive challenges",
-   "link": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
-   "summary": "Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.",
-   "published": "2026-12-22T06:31:41+00:00",
-   "source": "BBC Sport",
-   "category": "sports"
   },
   {
    "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
@@ -1784,14 +1808,6 @@
    "published": "2026-12-22T00:01:13+00:00",
    "source": "BBC Business",
    "category": "business"
-  },
-  {
-   "title": "Who has made Troy's Premier League team of the week?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
-   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "published": "2026-12-21T23:59:48+00:00",
-   "source": "BBC Sport",
-   "category": "sports"
   },
   {
    "title": "Why Canada is asking citizens to keep cash on hand",
@@ -2296,14 +2312,6 @@
    "published": "2026-12-19T23:05:29+00:00",
    "source": "BBC Asia",
    "category": "asia"
-  },
-  {
-   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-   "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
-   "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
-   "published": "2026-12-19T20:47:00+00:00",
-   "source": "DW",
-   "category": "world"
   }
  ]
 }
