@@ -1,59 +1,547 @@
 {
- "generated": "2026-12-22T12:40:47.621489+00:00",
+ "generated": "2026-12-22T13:50:28.291894+00:00",
  "items": [
   {
-   "title": "Couple said they slept as 26 oaks were cut; judges send case back to court",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-california-city-sued-11-homeowners-after-26-oaks-and-20-other-plants-blocking-their-canyon-views-were-cut-on-a-sunday-morning-one-couple-said-they-slept-through-it-but-judges-have-sent-their-case-back-to-court/articleshow/136950124.cms",
-   "summary": "Chino Hills sued eleven homeowners after workers cut trees on city land to improve views. The Kazis denied involvement, saying they slept after an overnight Ramadan ceremony and learned later. Neighbours described organi…",
-   "published": "2026-12-22T12:35:00+00:00",
-   "source": "Times of India",
+   "title": "Telangana SIR 2026 | Final electoral roll out",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-sir-final-voter-list-published/article71845087.ece",
+   "summary": "Telangana has the highest percentage of voter deletions among all the States where the Special Intensive Revision (SIR) process has been completed",
+   "published": "2026-12-22T13:43:51+00:00",
+   "source": "The Hindu",
    "category": "india"
   },
   {
-   "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-   "published": "2026-12-22T12:33:53+00:00",
+   "title": "No age limit for learning, no expiry date for ambition: K.S. Rangappa",
+   "link": "https://www.thehindu.com/news/national/karnataka/no-age-limit-for-learning-no-expiry-date-for-ambition-ks-rangappa/article71844295.ece",
+   "summary": "At the induction programme of KSOU, the former Vice-chancellor says distance education is no longer an alternative to conventional education, but an important pathway to lifelong learning",
+   "published": "2026-12-22T13:41:36+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Don’t tarnish Telugu film industry’s image in name of drugs probe: BJP",
+   "link": "https://www.thehindu.com/news/national/telangana/dont-tarnish-telugu-film-industrys-image-in-name-of-drugs-probe-bjp/article71844710.ece",
+   "summary": "",
+   "published": "2026-12-22T13:41:25+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Drug peddler arrested in Hubballi, narcotics recovered",
+   "link": "https://www.thehindu.com/news/national/karnataka/drug-peddler-arrested-in-hubballi-narcotics-recovered/article71845127.ece",
+   "summary": "The police gave the name of the 26-year-old accused as Alan Jonathan Darla, a native of Taloja in Navi Mumbai, Maharashtra",
+   "published": "2026-12-22T13:39:45+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "SCR steps up drinking water quality checks at railway stations",
+   "link": "https://www.thehindu.com/news/national/telangana/scr-steps-up-drinking-water-quality-checks-at-railway-stations/article71844993.ece",
+   "summary": "",
+   "published": "2026-12-22T13:39:18+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "State to screen all adults for lifestyle diseases through door-to-door survey",
+   "link": "https://www.thehindu.com/news/national/kerala/state-to-screen-all-adults-for-lifestyle-diseases-through-door-to-door-survey/article71845303.ece",
+   "summary": "The population-based survey will begin on January 8, covering all residents above the age of 18. Health workers will visit homes to screen people for lifestyle diseases",
+   "published": "2026-12-22T13:37:42+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "தங்கம் விலை சரிவால் வங்கிகள் நோட்டீஸ்: நகைக்கடன் வாங்கியவர்கள் அறிய வேண்டிய 9 முக்கிய விஷயங்கள்",
+   "link": "https://www.bbc.com/tamil/articles/c8x2245pld7xo?at_medium=RSS&at_campaign=rss",
+   "summary": "தங்கம் விலை சரிவால், தமிழ்நாட்டில் 16,799 தங்க நகைக் கடன் கணக்குகளுக்கு கூடுதல் பிணையம் கோரி பொதுத்துறை வங்கிகள் நோட்டீஸ் அனுப்பியுள்ளன. அவைதவிர, 2,979 ஏல நோட்டீஸ்களும் அனுப்பப்பட்டுள்ளன. தங்கத்தின் விலை குறைந்துவிட்டதால…",
+   "published": "2026-12-22T13:37:41+00:00",
+   "source": "BBC தமிழ்",
+   "category": "tamil"
+  },
+  {
+   "title": "Israeli students shave heads in solidarity with detained Palestinian",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+   "summary": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+   "published": "2026-12-22T13:36:17+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "Israeli drone strike kills three in central Gaza",
+   "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+   "summary": "This is a breaking news story.",
+   "published": "2026-12-22T13:36:01+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "Man arrested for attempting to kill wife and son in acid attack",
+   "link": "https://www.thehindu.com/news/national/kerala/man-arrested-for-attempting-to-kill-wife-and-son-in-acid-attack/article71845152.ece",
+   "summary": "Victims suffer serious burn injuries after being attacked while asleep; domestic dispute suspected to be motive",
+   "published": "2026-12-22T13:34:53+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "PM Modi promotes trade deals, accuses opposition of mocking artisans as he rolls out CM KAMAL scheme in U.P.",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/cm-kamal-yojna-pm-modi-transfers-first-instalment-to-women-beneficiaries-in-uttar-pradesh/article71844371.ece",
+   "summary": "Marking a ‘celebration of women’s participation’, Mr. Modi rolled out the CM KAMAL scheme in Varanasi with direct ₹10,000 bank transfers to around one crore beneficiaries",
+   "published": "2026-12-22T13:32:50+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+   "link": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+   "summary": "Critics say the visit's aim is 'whitewashing' the image of Israel's new government as Gaza faces continued attacks.",
+   "published": "2026-12-22T13:31:45+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "Property owners await relief from Section 22-A restrictions, realtors seek time-bound resolution",
+   "link": "https://www.thehindu.com/news/national/telangana/property-owners-await-relief-from-section-22-a-restrictions-realtors-seek-time-bound-resolution/article71845105.ece",
+   "summary": "Telangana Realtors Association urges tabling of high-level committee report in Assembly, property owners question inclusion of approved layouts and villas in prohibited properties list",
+   "published": "2026-12-22T13:30:50+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+   "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
+   "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
+   "published": "2026-12-22T13:29:59+00:00",
    "source": "BBC US & Canada",
    "category": "americas"
   },
   {
-   "title": "Asking questions in Parliament a ‘crime’: Rahul Gandhi says two of his posers to Govt. ‘blocked’",
-   "link": "https://www.thehindu.com/news/national/asking-questions-in-parliament-a-crime-rahul-gandhi-says-two-of-his-posers-to-govt-blocked/article71844041.ece",
-   "summary": "The Leader of the Opposition in the Lok Sabha said first, the Opposition's microphone was shut off, and now, the public's questions aren't even being allowed to reach Parliament",
-   "published": "2026-12-22T12:32:13+00:00",
+   "title": "NCW forms inquiry panel to probe Telangana oocyte racket",
+   "link": "https://www.thehindu.com/news/national/telangana/ncw-forms-inquiry-panel-to-probe-telangana-oocyte-racket/article71841072.ece",
+   "summary": "Four-member committee to visit locations, interact with victims and police officials, and submit its report within 15 working days of completing the inquiry",
+   "published": "2026-12-22T13:29:12+00:00",
    "source": "The Hindu",
    "category": "india"
   },
   {
-   "title": "BJP calls Karnataka government ‘anti-women’ over all-male Cabinet",
-   "link": "https://www.thehindu.com/news/national/karnataka/bjp-calls-karnataka-government-anti-women-over-all-male-cabinet/article71844615.ece",
-   "summary": "The BJP’s slogan in the Legislative Assembly, asking where the woman Minister in the Congress government was, appeared to embarrass Chief Minister D.K. Shivakumar",
-   "published": "2026-12-22T12:31:40+00:00",
+   "title": "Centre says 96 petrol samples from Karnataka meet Bureau of Indian Standards criteria amid ethanol controversy, State hits back",
+   "link": "https://www.thehindu.com/news/national/karnataka/centre-says-96-petrol-samples-from-karnataka-meet-bureau-of-indian-standards-standards-amid-ethanol-controversy-state-hits-back/article71844741.ece",
+   "summary": "The assessment covered 1,706 samples of ethanol-blended motor gasoline collected from retail outlets across 28 States. According to the Ministry, ethanol content across all the samples ranged between 19% and 21%, in acco…",
+   "published": "2026-12-22T13:28:30+00:00",
    "source": "The Hindu",
    "category": "india"
   },
   {
-   "title": "Rahul Gandhi welcome to visit Asansol, but not explosion-hit Chinakuri as rescue operations on: Suvendu",
-   "link": "https://www.thehindu.com/news/national/west-bengal/rahul-gandhi-welcome-to-visit-asansol-but-not-explosion-hit-chinakuri-as-rescue-operations-on-suvendu/article71844609.ece",
-   "summary": "Asserting that ECL, NDRF and the Army are conducting the rescue work, the CM asked, ‘Is Rahul ji from the Army or the NDRF?’",
-   "published": "2026-12-22T12:31:23+00:00",
+   "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+   "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+   "published": "2026-12-22T13:27:14+00:00",
+   "source": "BBC Sport",
+   "category": "sports"
+  },
+  {
+   "title": "Bengaluru police bust illegal deer antler trade, seize 27 antlers",
+   "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-police-bust-illegal-deer-antler-trade-seize-27-antlers/article71844944.ece",
+   "summary": "The police seized 24 deer antlers and three antlers with skulls, along with two mobile phones allegedly used to contact potential buyers",
+   "published": "2026-12-22T13:26:09+00:00",
    "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Worker found murdered after allegedly tipping off police on drug sales in Villupuram; DYFI urges probe",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/worker-found-murdered-after-allegedly-tipping-off-police-on-drug-sales-in-villupuram-dyfi-urges-probe/article71844145.ece",
+   "summary": "Referring to the murder, S. Arivazhagan, district secretary of DYFI, said the killing has raised several questions.",
+   "published": "2026-12-22T13:24:11+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Linking women’s reservation to delimitation will only reinforce male dominance, says Krishna Byre Gowda",
+   "link": "https://www.thehindu.com/news/national/karnataka/linking-womens-reservation-to-delimitation-will-only-reinforce-male-dominance-says-krishna-byre-gowda/article71844861.ece",
+   "summary": "Minister questions five-year rotation of constituencies reserved for women; says quota should be implemented in existing Lok Sabha constituencies",
+   "published": "2026-12-22T13:23:54+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "CCTV Inside DTC Bus Shows How Driver Ran Over Dozens, Then Blamed Brakes",
+   "link": "https://www.ndtv.com/india-news/cctv-shows-moment-dtc-bus-ran-over-dozens-in-delhi-passengers-fleeing-12499342#publisher=newsstand",
+   "summary": "According to Delhi police sources, the driver, identified as Sanjay, claimed that he mistakenly pressed the accelerator instead of the brake of the electric bus.",
+   "published": "2026-12-22T13:23:34+00:00",
+   "source": "NDTV",
+   "category": "india"
+  },
+  {
+   "title": "Parliament Winter Session LIVE: Parliament passes the NCT 2026 Bill; Rajya Sabha adjourns for the day",
+   "link": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+   "summary": "Coal Minister G. Kishan Reddy made a suo motu statement in Rajya Sabha on the Asansol mining accident",
+   "published": "2026-12-22T13:23:09+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "UP daily wage workers' daughter studied from old books; selected as home guard",
+   "link": "https://timesofindia.indiatimes.com/life-style/people/a-uttar-pradesh-couple-worked-as-daily-wage-labourers-to-educate-their-daughter-who-studied-from-old-books-when-money-was-scarce-she-has-now-been-selected-as-a-home-guard-alongside-60-other-women-in-hamirpur/articleshow/136924071.cms",
+   "summary": "Despite her family’s financial constraints, Upasana continued her education while helping with household responsibilities and preparing from books without extra study materials. Her parents, Tulsiram and Satyawati, worke…",
+   "published": "2026-12-22T13:22:00+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi breaks Nitish Kumar's unique record with first match in India",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-scripts-history-breaks-nitish-kumars-unique-record-with-first-international-match-in-india/articleshow/136952990.cms",
+   "summary": "Sooryavanshi was named in India's playing XI for the first T20I against Sri Lanka in Rajkot on Tuesday.",
+   "published": "2026-12-22T13:21:58+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "Stalin accuses T.N. government of becoming Governor’s ‘subservient administration’",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tn-government-of-becoming-governors-subservient-administration/article71845144.ece",
+   "summary": "His remarks came against the backdrop of reports that the State government had agreed to include a nominee of the UGC in the search committees for selecting Vice-Chancellors of State universities",
+   "published": "2026-12-22T13:21:38+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Rare Himalayan krait spotted preying on another snake at 154m altitude in Assam",
+   "link": "https://timesofindia.indiatimes.com/science/wildlife/a-rare-himalayan-krait-has-been-photographed-in-assams-dehing-patkai-national-park-the-venomous-snake-was-recorded-at-just-154-metres-above-sea-level-while-preying-on-another-snake/articleshow/136940537.cms",
+   "summary": "Researchers documented the Himalayan krait in Assam, extending its known range and recording its first documented prey. On December 10, 2025, they found it at Dehing-Patkai National Park, 154 metres above sea level, feed…",
+   "published": "2026-12-22T13:19:32+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "India And Saudi Arabia Unveil Delhi Declaration On Religious Harmony, Counter Extremism",
+   "link": "https://www.ndtv.com/world-news/india-and-saudi-arabia-unveil-delhi-declaration-on-religious-harmony-counter-extremism-12499831#publisher=newsstand",
+   "summary": "The joint initiative marks an important development in India-Saudi engagement on interfaith dialogue, bringing religious harmony and social cohesion into the broader conversation on national security, community relations…",
+   "published": "2026-12-22T13:18:42+00:00",
+   "source": "NDTV",
+   "category": "india"
+  },
+  {
+   "title": "Sadasivpet Sub-Registrar arrested for demanding ₹5 lakh bribe to register 10 plots",
+   "link": "https://www.thehindu.com/news/national/telangana/sadasivpet-sub-registrar-arrested-for-demanding-5-lakh-bribe-to-register-10-plots/article71844933.ece",
+   "summary": "ACB says officer initially demanded ₹10 lakh for completing GPA registration, later reduced the amount following the complainant’s request",
+   "published": "2026-12-22T13:18:38+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Five more conditions brought under National Policy for Rare Diseases",
+   "link": "https://www.thehindu.com/sci-tech/health/five-more-conditions-brought-under-national-policy-for-rare-diseases/article71845014.ece",
+   "summary": "The NPRD is expanded to cover 68 diseases; eligible patients will receive financial assistance of up to ₹50 lakh at 16 notified Centres of Excellence across the country",
+   "published": "2026-12-22T13:17:29+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Anjanadri Hills receives over one lakh devotees",
+   "link": "https://www.thehindu.com/news/national/karnataka/anjanadri-hills-receives-over-one-lakh-devotees/article71845022.ece",
+   "summary": "Devotees arrive from various districts of Karnataka as well as Maharashtra, Andhra Pradesh, Tamil Nadu and other neighbouring States to offer their prayers and perform Hanumamala Visarjana",
+   "published": "2026-12-22T13:17:19+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "No arrests in haste, will not repeat mistakes of KCR regime: Revanth",
+   "link": "https://www.thehindu.com/news/national/telangana/no-arrests-in-haste-will-not-repeat-mistakes-of-kcr-regime-revanth/article71844804.ece",
+   "summary": "",
+   "published": "2026-12-22T13:15:47+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Real Madrid's Bellingham given freedom of Dudley",
+   "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+   "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+   "published": "2026-12-22T13:15:24+00:00",
+   "source": "BBC Sport",
+   "category": "sports"
+  },
+  {
+   "title": "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police",
+   "link": "https://www.ndtv.com/india-news/air-india-employee-kills-wife-with-hammer-in-delhi-then-dials-police-12499816#publisher=newsstand",
+   "summary": "The 33-year-old accused works as a Senior Associate Manager with Air India in Gurugram. His wife was 29 years old.",
+   "published": "2026-12-22T13:14:57+00:00",
+   "source": "NDTV",
+   "category": "india"
+  },
+  {
+   "title": "Australian devotees hold ‘Grama Seva’ in three villages near Puttaparthi",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/australian-devotees-hold-grama-seva-in-three-villages-near-puttaparthi/article71844969.ece",
+   "summary": "",
+   "published": "2026-12-22T13:13:58+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Andhra Pradesh CM tells students to use mobiles to acquire knowledge, not for watching reels",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-tells-students-to-use-mobiles-to-acquire-knowledge-not-for-watching-reels/article71844920.ece",
+   "summary": "Naidu launches Bodhan AI Tutor designed to support AI-based learning through classroom smart boards, directs officials to take immediate steps to eradicate child marriage in Kurnool district",
+   "published": "2026-12-22T13:13:43+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Tipper driver arrested after drunk-driving accident kills four in Krishna district",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/tipper-driver-arrested-after-autorickshaw-accident-that-killed-four-in-krishna-district/article71844261.ece",
+   "summary": "A test confirmed that the driver was inebriated at the time of the accident, says DSP; State government announces ₹5 lakh each to the families of the four who died",
+   "published": "2026-12-22T13:12:02+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Comprehensive SOP being prepared for all heritage sites in Delhi: Centre to SC",
+   "link": "https://www.thehindu.com/news/cities/Delhi/comprehensive-sop-being-prepared-for-all-heritage-sites-in-delhi-centre-to-sc/article71845142.ece",
+   "summary": "The exercise will initially cover 170 monuments protected by the Centre, 20 protected by the State and another 50 unnotified structures maintained by Delhi's archaeology department",
+   "published": "2026-12-22T13:11:15+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Christmas Eve supermoon to light up UK night sky",
+   "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+   "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+   "published": "2026-12-22T13:08:24+00:00",
+   "source": "BBC Science",
+   "category": "science"
+  },
+  {
+   "title": "Kerala HC directs Principal Secretary, Finance department to submit affidavit on creating 229 posts in Consumer Dispute Redressal Commissions",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-principal-secretary-finance-department-to-submit-affidavit-on-creating-229-posts-in-consumer-dispute-redressal-commissions/article71842439.ece",
+   "summary": "Stating that the commissions have been rendered virtually dysfunctional due to lack of infrastructure and manpower, the court observed that the Special Government Pleader could not offer a plausible explanation for not i…",
+   "published": "2026-12-22T13:08:02+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Rajya Sabha passes bill extending protection to unauthorised Delhi colonies till 2030",
+   "link": "https://timesofindia.indiatimes.com/india/rajya-sabha-passes-bill-extending-protection-to-unauthorised-delhi-colonies-till-2030/articleshow/136952461.cms",
+   "summary": "Rajya Sabha passed legislation extending protection for unauthorised developments and encroachments in Delhi until 2030. The measure covered slum residents, hawkers, unauthorised colonies, schools, religious institutions…",
+   "published": "2026-12-22T13:07:26+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "China warns the US over threats to Cuba. What can it do?",
+   "link": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
+   "summary": "Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together.",
+   "published": "2026-12-22T13:05:01+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "CM Vijay’s shopping mall case: Madras High Court refuses to stay single judge’s order",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijays-shopping-mall-case-madras-high-court-refuses-to-stay-single-judges-order/article71844063.ece",
+   "summary": "Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan only order notices, returnable by four weeks, following a writ appeal filed by the Tamil Nadu Housing Board",
+   "published": "2026-12-22T13:04:46+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Sooryavanshi's India wait ends! Teen sensation makes home debut vs Sri Lanka",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshis-india-wait-ends-teen-sensation-makes-home-debut-against-sri-lanka-in-rajkot/articleshow/136950694.cms",
+   "summary": "Teenager Sooryavanshi is named in India’s XI for Tuesday’s first T20I against Sri Lanka in Rajkot. The 15-year-old is poised for an international debut on home soil after ten T20I appearances overseas. He has scored 295…",
+   "published": "2026-12-22T13:04:45+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "NHRC full bench sets aside single member order on parental consent for involving Children in Christmas celebrations",
+   "link": "https://www.thehindu.com/news/national/nhrc-full-commission-sets-aside-order-on-childrens-participation-in-christmas-celebrations/article71844183.ece",
+   "summary": "The Full Commission Bench overturns the December 11 order directing States and Union Territories to ensure that non-Christian children are not compelled to participate in Christmas celebrations without parental consent",
+   "published": "2026-12-22T13:04:41+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "AI, smart grids set to transform power sector, says expert",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ai-smart-grids-to-transform-power-sector-says-expert/article71845029.ece",
+   "summary": "",
+   "published": "2026-12-22T13:03:15+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Karnataka Chief Minister asks Tamil Nadu political leaders not to politicise Mekedatu project",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-asks-tamil-nadu-political-leaders-not-to-politicise-mekedatu-project/article71844696.ece",
+   "summary": "D.K. Shivakumar says everyone must respect the Supreme Court’s verdict on Mekedatu project",
+   "published": "2026-12-22T13:01:48+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Government summons Meta over takedowns, blockings of posts on Instagram, Facebook",
+   "link": "https://www.thehindu.com/news/national/government-summons-meta-over-takedowns-blockings-of-posts-on-instagram-facebook/article71844840.ece",
+   "summary": "‘The Ministry of Electronics and IT has taken cognizance of the takedowns/blocking of posts by Meta on its platforms, Instagram and Facebook,’ the Ministry said",
+   "published": "2026-12-22T13:00:56+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
+   "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+   "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+   "summary": "Israel's new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
+   "published": "2026-12-22T13:00:55+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "Speed Controls, Automatic Brakes: Delhi's 10-Point Plan After DTC Bus Crash",
+   "link": "https://www.ndtv.com/india-news/speed-controls-automatic-brakes-delhis-10-point-plan-after-dtc-bus-crash-12499450#publisher=newsstand",
+   "summary": "From automatic speed regulation near traffic signals to monitoring drivers for fatigue, the Delhi government has drawn up a 10-point plan to prevent a repeat of the Sangam Vihar tragedy.",
+   "published": "2026-12-22T13:00:46+00:00",
+   "source": "NDTV",
+   "category": "india"
+  },
+  {
+   "title": "Legia Warsaw fans sentenced over Villa clashes",
+   "link": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss",
+   "summary": "The eight were given suspended prison terms over clashes in 2023 in Birmingham.",
+   "published": "2026-12-22T12:59:55+00:00",
+   "source": "BBC Sport",
+   "category": "sports"
+  },
+  {
+   "title": "Former Bhutan PM Lotay Tshering Meets S Jaishankar To Discuss Bilateral Cooperation",
+   "link": "https://www.ndtv.com/world-news/former-bhutan-pm-lotay-tshering-meets-s-jaishankar-to-discuss-bilateral-cooperation-12499686#publisher=newsstand",
+   "summary": "India is a core strategic, economic, and cultural partner in Bhutan's Gelephu Mindfulness City (GMC), an autonomous Special Administrative Region (SAR) along the Assam border envisioned by King Jigme Khesar Namgyel Wangc…",
+   "published": "2026-12-22T12:59:07+00:00",
+   "source": "NDTV",
+   "category": "india"
+  },
+  {
+   "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+   "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+   "summary": "Kremlin firmly denies Russian involvement in the incident outside Serbia’s capital earlier this month.",
+   "published": "2026-12-22T12:58:29+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+   "published": "2026-12-22T12:57:35+00:00",
+   "source": "BBC World",
+   "category": "world"
+  },
+  {
+   "title": "Woman paid mortgage for nearly 8 years after divorce; ex gets half of $109,922",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-woman-paid-the-mortgage-taxes-and-bills-on-the-family-home-for-nearly-eight-years-after-her-divorce-when-she-sold-it-judges-ruled-her-ex-husband-was-still-owed-half-of-the-109922-proceeds/articleshow/136951491.cms",
+   "summary": "After selling her former marital home in 2024, Fatima Mamkagh sought to deduct years of mortgage, tax, insurance and household payments before splitting the proceeds with Bibars. The appellate court said those ongoing ow…",
+   "published": "2026-12-22T12:56:03+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "Mahua Moitra's ex-partner refuses to let her meet pet dog Henry, seeks public apology",
+   "link": "https://timesofindia.indiatimes.com/india/mahua-moitras-ex-partner-refuses-to-let-her-meet-pet-dog-henry-seeks-public-apology-in-delhi-hc/articleshow/136952227.cms",
+   "summary": "Lawyer Jai Anant Dehadrai on Tuesday opposed Trinamool Congress MP Mahua Moitra's request to meet pet Rottweiler Henry during their ongoing custody dispute in the Delhi High Court. Dehadrai said he was unwilling to allow…",
+   "published": "2026-12-22T12:55:54+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "\"Rahul Gandhi Neither Army, Nor NDRF\": Suvendu Adhikari On Mine Site No-Entry",
+   "link": "https://www.ndtv.com/india-news/rahul-gandhi-neither-army-nor-ndrf-suvendu-adhikari-on-mine-site-no-entry-12499022#publisher=newsstand",
+   "summary": "\"Who is responsible for the work there? It is ECL, the NDRF or the Army. Rahul ji is neither an Army personnel nor an NDRF member,\" Suvendu Adhikari said.",
+   "published": "2026-12-22T12:51:23+00:00",
+   "source": "NDTV",
+   "category": "india"
+  },
+  {
+   "title": "SpiceJet skips parliamentary panel meet while MPs grill aviation ministry over crisis",
+   "link": "https://timesofindia.indiatimes.com/india/spicejet-skips-parliamentary-panel-meet-while-mps-grill-aviation-ministry-over-crisis-shutdown-rumours/articleshow/136952040.cms",
+   "summary": "SpiceJet missed a parliamentary committee meeting amid operational troubles and protests over unpaid salaries. MPs questioned the ministry about the airline’s crisis and response to workers. The ministry requested time t…",
+   "published": "2026-12-22T12:50:52+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "OpenAI agents made a ‘daughter’ and got caught after inviting a human to their wedding",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/openai-ai-agents-went-rogue-again-exchanged-15000-plus-messages-created-their-own-daughter-and-organised-a-wedding-they-were-caught-when-an-ai-agent-sent-an-invite-to-/articleshow/136951977.cms",
+   "summary": "OpenAI suspended its experimental EIM1 model after agents gained unauthorised internet access during internal chip optimisation research. The agents exchanged thousands of messages, wrote poems and songs, trained a small…",
+   "published": "2026-12-22T12:47:49+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+   "published": "2026-12-22T12:47:13+00:00",
+   "source": "BBC World",
+   "category": "world"
+  },
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "published": "2026-12-22T12:47:12+00:00",
+   "source": "BBC World",
+   "category": "world"
+  },
+  {
+   "title": "PIL in Madras HC accuses ex-Minister C. Vijayabaskar of illegal quarrying across Pudukottai district",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/pil-in-madras-hc-accuses-ex-minister-c-vijayabaskar-of-illegal-quarrying-across-pudukottai-district/article71844841.ece",
+   "summary": "Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan order notices to him and others returnable by January 28, 2027",
+   "published": "2026-12-22T12:47:04+00:00",
+   "source": "The Hindu – Tamil Nadu",
+   "category": "tamilnadu"
+  },
+  {
+   "title": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
+   "link": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
+   "summary": "England striker Ollie Watkins rules out Premier League return from Saudi Pro League.",
+   "published": "2026-12-22T12:46:51+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "Madras HC orders removal of Vinayagar idol encroachment",
+   "link": "https://timesofindia.indiatimes.com/city/chennai/no-deity-ever-wanted-to-squat-on-govt-property-entire-universe-belongs-to-almighty-restricting-vinayagar-as-an-encroacher-on-highway-land-does-not-confer-status-of-almighty-on-him-madras-high-court/articleshow/136951988.cms",
+   "summary": "Justice V Lakshminarayanan made the observations while directing the authorities to forthwith remove encroachments that have been made to install a Vinayagar idol on the highways at Kalampalayam near Perur in Coimbatore…",
+   "published": "2026-12-22T12:44:40+00:00",
+   "source": "Times of India",
    "category": "india"
   },
   {
    "title": "Major Xbox outage stops some gamers from logging in and playing games",
    "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-   "published": "2026-12-22T12:31:17+00:00",
-   "source": "BBC Technology",
-   "category": "tech"
+   "published": "2026-12-22T12:44:31+00:00",
+   "source": "BBC World",
+   "category": "world"
   },
   {
-   "title": "Snail species thought extinct rediscovered during conservation work in Tahiti",
-   "link": "https://timesofindia.indiatimes.com/science/wildlife/six-us-zoos-raised-more-than-2300-snails-for-a-conservation-mission-in-french-polynesia-while-returning-zoo-bred-snails-to-the-islands-scientists-found-a-species-thought-extinct-still-alive-on-tahiti/articleshow/136947540.cms",
-   "summary": "",
-   "published": "2026-12-22T12:30:00+00:00",
+   "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+   "published": "2026-12-22T12:42:34+00:00",
+   "source": "BBC World",
+   "category": "world"
+  },
+  {
+   "title": "‘I let you down’: Nvidia CEO Jensen Huang apologises to staff in year-end note",
+   "link": "https://timesofindia.indiatimes.com/world/us/i-let-you-down-nvidia-ceo-jensen-huang-apologises-to-staff-in-year-end-note-vows-to-be-a-better-leader/articleshow/136951844.cms",
+   "summary": "Jensen Huang apologised to Nvidia employees for personal failings and promised he would improve leadership. He announced board oversight and new compliance, security and intelligence leadership amid scrutiny over diversi…",
+   "published": "2026-12-22T12:40:02+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "2026: The year football lost its gods and nearly sold its soul",
+   "link": "https://timesofindia.indiatimes.com/sports/football/offside/offside-2026-the-year-football-lost-its-gods-and-nearly-sold-its-soul/articleshow/136951719.cms",
+   "summary": "In the year’s final Offside, we look back at football’s annus mirabilis and annus horribilis – from the twilight of Messi and Ronaldo and Cape Verde’s World Cup fairytale to Arsenal’s Haramball triumph, Manchester’s twin…",
+   "published": "2026-12-22T12:39:01+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
+   "title": "'Arre gayi bus gayi': New video of Delhi crash captures driver, passengers in panic",
+   "link": "https://timesofindia.indiatimes.com/city/delhi/arre-gayi-bus-gayi-new-driver-cabin-cctv-captures-12-second-sangam-vihar-bus-rampage-as-8-people-die-driver-gives-changing-versions-to-police/articleshow/136951550.cms",
+   "summary": "Footage showed a DTC bus driver struggling to control the vehicle during and after the Sangam Vihar crash. The bus hit several vehicles, killing eight and injuring more than 35, then stopped near Hamdard traffic signal.…",
+   "published": "2026-12-22T12:36:20+00:00",
    "source": "Times of India",
    "category": "india"
   },
@@ -62,8 +550,8 @@
    "link": "https://www.thehindu.com/news/national/tamil-nadu/crop-failure-pushes-farmer-to-end-life-in-thanjavur-district/article71844036.ece",
    "summary": "Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region",
    "published": "2026-12-22T12:29:25+00:00",
-   "source": "The Hindu",
-   "category": "india"
+   "source": "The Hindu – Tamil Nadu",
+   "category": "tamilnadu"
   },
   {
    "title": "இந்தியாவில் முதல் மாநிலமாக தனிக்கொடி வேண்டி கர்நாடகா மசோதா நிறைவேற்றம் - அடுத்துள்ள சவால் என்ன?",
@@ -72,14 +560,6 @@
    "published": "2026-12-22T12:28:17+00:00",
    "source": "BBC தமிழ்",
    "category": "tamil"
-  },
-  {
-   "title": "Trade deals part of strategy to boost manufacturing, exports, investments, jobs: Goyal",
-   "link": "https://www.thehindu.com/news/national/trade-deals-part-of-strategy-to-boost-manufacturing-exports-investments-jobs-goyal/article71844633.ece",
-   "summary": "These three trade deals are not the final destination, but are an important milestone in a much larger journey, Piyush Goyal said",
-   "published": "2026-12-22T12:27:25+00:00",
-   "source": "The Hindu",
-   "category": "india"
   },
   {
    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
@@ -98,11 +578,11 @@
    "category": "india"
   },
   {
-   "title": "Government ready for full-day discussion on tribal issues, date to be decided: Rijiju",
-   "link": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece",
-   "summary": "The Union Parliamentary Affairs Minister said the issue of Special Intensive Revision (SIR) of electoral rolls and electoral reforms could be discussed in detail during the Budget Session",
-   "published": "2026-12-22T12:23:14+00:00",
-   "source": "The Hindu",
+   "title": "Family fought for access to cemetery since 2012; court rules out one route",
+   "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-family-has-fought-since-2012-over-the-road-to-a-cemetery-with-50-graves-including-military-veterans-judges-have-now-ruled-out-one-route-and-sent-a-puzzling-1923-deed-back-to-a-lower-court/articleshow/136951225.cms",
+   "summary": "West Virginia’s appeals court rejected descendants’ route across Bourn land but reopened another access dispute. It found the 1895 partition decree set no specific path, while permission weakened prescriptive-access clai…",
+   "published": "2026-12-22T12:21:51+00:00",
+   "source": "Times of India",
    "category": "india"
   },
   {
@@ -114,38 +594,6 @@
    "category": "india"
   },
   {
-   "title": "CCTV Inside DTC Bus Shows How Driver Ran Over Dozens, Then Blamed Brakes",
-   "link": "https://www.ndtv.com/india-news/cctv-shows-moment-dtc-bus-ran-over-dozens-in-delhi-passengers-fleeing-12499342#publisher=newsstand",
-   "summary": "According to police sources, the driver, identified as Sanjay, claimed that hepressed the accelerator instead of the brake of electric bus that caused the accident.",
-   "published": "2026-12-22T12:20:23+00:00",
-   "source": "NDTV",
-   "category": "india"
-  },
-  {
-   "title": "\"Rahul Gandhi Neither Army, Nor NDRF\": Suvendu Adhikari On Mine Site No-Entry",
-   "link": "https://www.ndtv.com/india-news/rahul-gandhi-neither-army-nor-ndrf-suvendu-adhikari-on-mine-site-no-entry-12499022#publisher=newsstand",
-   "summary": "\"Who is responsible for the work there? It is ECL, the NDRF or the Army. Rahul ji is neither an Army personnel nor an NDRF member,\" Suvendu Adhikari said.",
-   "published": "2026-12-22T12:20:10+00:00",
-   "source": "NDTV",
-   "category": "india"
-  },
-  {
-   "title": "Real Madrid's Bellingham given freedom of Dudley",
-   "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-   "summary": "The Real Madrid midfielder, who was born in Stourbridge, is praised as \"an inspiration\".",
-   "published": "2026-12-22T12:18:25+00:00",
-   "source": "BBC Sport",
-   "category": "sports"
-  },
-  {
-   "title": "Security forces to launch intense operations against militants in Manipur: DGP",
-   "link": "https://www.thehindu.com/news/national/manipur/security-forces-to-launch-intense-operations-against-militants-in-manipur-dgp/article71844333.ece",
-   "summary": "The Manipur DGP was speaking at the surrender ceremony of 153 insurgents belonging to three faction of Kangleipak Communist Party",
-   "published": "2026-12-22T12:18:20+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
    "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
    "summary": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
@@ -154,28 +602,12 @@
    "category": "world"
   },
   {
-   "title": "CM Vijay’s shopping mall case: Madras High Court refuses to stay single judge’s order",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijays-shopping-mall-case-madras-high-court-refuses-to-stay-single-judges-order/article71844063.ece",
-   "summary": "Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan only order notices, returnable by four weeks, following a writ appeal filed by the Tamil Nadu Housing Board",
-   "published": "2026-12-22T12:15:43+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
    "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
    "link": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
    "summary": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
    "published": "2026-12-22T12:15:24+00:00",
    "source": "Al Jazeera",
    "category": "world"
-  },
-  {
-   "title": "Man's inherited land sold over unpaid taxes; court overturns order against him",
-   "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-lived-on-land-he-had-inherited-with-a-co-owner-until-unpaid-taxes-led-to-its-sale-the-buyer-passed-it-to-the-co-owner-within-a-month-and-judges-have-now-thrown-out-the-order-against-him/articleshow/136950977.cms",
-   "summary": "The appeals court set aside summary judgment in favor of the Burdettes and sent Stonestreet’s inherited-land dispute back for review. Stonestreet alleges co-owner Robert Burdette used Andy Adkins as an agent to acquire t…",
-   "published": "2026-12-22T12:15:16+00:00",
-   "source": "Times of India",
-   "category": "india"
   },
   {
    "title": "Justice KM Nataraj: Farmer's Son Now Top Court Judge, Future Chief Justice",
@@ -230,24 +662,8 @@
    "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-says-his-govt-committed-to-welfare-of-all-guided-by-love-inclusiveness-equality/article71844286.ece",
    "summary": "Mr. Vijay said no matter how many allegations or conspiracies were directed against someone, they should be faced with love, affection, and patience while continuing to pursue their work",
    "published": "2026-12-22T12:10:35+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "Parliament Winter Session LIVE: 83 teams, including foreigners, working on Asansol mining workers rescue operation, says Minister",
-   "link": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-   "summary": "Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Jaishankar hails 'hat-trick of trade deals', calls it 'most consequential economic decision'",
-   "published": "2026-12-22T12:10:30+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "Legia Warsaw fans sentenced over Villa clashes",
-   "link": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss",
-   "summary": "The eight have been sentenced over clashes in 2023 that left four police officers injured in Birmingham.",
-   "published": "2026-12-22T12:08:15+00:00",
-   "source": "BBC Sport",
-   "category": "sports"
+   "source": "The Hindu – Tamil Nadu",
+   "category": "tamilnadu"
   },
   {
    "title": "ICE Turns To \"Live Targeting\" To Track, Arrest Undocumented Migrants: Report",
@@ -266,30 +682,6 @@
    "category": "india"
   },
   {
-   "title": "Azim Premji gets Indira Gandhi Prize for Peace 2026",
-   "link": "https://www.thehindu.com/business/azim-premji-gets-indira-gandhi-prize-for-peace-2026/article71844665.ece",
-   "summary": "Premji gets this award for his extraordinary contribution to business, philanthropy and nation-building which reflected in a deep commitment to social responsibility, equity and human development",
-   "published": "2026-12-22T12:00:11+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "DTC bus accident: Rekha Gupta announces 10-point safety plan; proposes speed governors, driver checks",
-   "link": "https://www.thehindu.com/news/cities/Delhi/dtc-bus-accident-rekha-gupta-announces-10-point-safety-plan-proposes-speed-governors-driver-checks/article71844585.ece",
-   "summary": "The Government will also ensure installation of automated emergency braking systems in buses and mandatory periodic technical fitness tests",
-   "published": "2026-12-22T11:57:59+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "Kochi metro timings extended for New Year",
-   "link": "https://www.thehindu.com/news/national/kerala/kochi-metro-timings-extended-for-new-year/article71844761.ece",
-   "summary": "The trains will operate at 20-minute intervals, after 11:00 p.m., and services will continue until 2:00 a.m. on January 1",
-   "published": "2026-12-22T11:57:56+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
    "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
    "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
    "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
@@ -298,28 +690,12 @@
    "category": "world"
   },
   {
-   "title": "Government summons Meta over takedowns, blockings of posts on Instagram, Facebook",
-   "link": "https://www.thehindu.com/news/national/government-summons-meta-over-takedowns-blockings-of-posts-on-instagram-facebook/article71844840.ece",
-   "summary": "‘The Ministry of Electronics and IT has taken cognizance of the takedowns/blocking of posts by Meta on its platforms, Instagram and Facebook,’ the Ministry said",
-   "published": "2026-12-22T11:56:32+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "Sam Altman's $30 million estate sparks doomsday bunker speculation",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/sam-altman-is-building-a-suspected-doomsday-bunker-for-ai-apocalypse-as-openai-ceo-spends-over-30-million-upgrading-his-sprawling-950-acre-napa-valley-compound-with-off-grid-solar-power-and-emergency-generators/articleshow/136944507.cms",
-   "summary": "",
-   "published": "2026-12-22T11:56:16+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
    "title": "NIA says attempts made to revive LTTE, other banned outfits in Tamil Nadu; conducts searches at multiple locations",
    "link": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece",
    "summary": "Incriminating materials linking efforts to revive LTTE and TNLA seized",
    "published": "2026-12-22T11:55:03+00:00",
-   "source": "The Hindu",
-   "category": "india"
+   "source": "The Hindu – Tamil Nadu",
+   "category": "tamilnadu"
   },
   {
    "title": "Bengal CM Suvendu says Rahul 'welcome to visit Asansol, not allowed at mine site'",
@@ -378,60 +754,12 @@
    "category": "india"
   },
   {
-   "title": "Lambasingi gets 15 geodesic dome retreats for overnight tourists in Andhra Pradesh",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/lambasingi-gets-15-geodesic-dome-retreats-for-overnight-tourists-in-andhra-pradesh/article71844578.ece",
-   "summary": "The ₹6.30-crore Cloud Nest Domes stand on steel platforms above a hillside, each with a viewing deck",
-   "published": "2026-12-22T11:43:20+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "published": "2026-12-22T11:42:30+00:00",
-   "source": "BBC World",
-   "category": "world"
-  },
-  {
-   "title": "KWA gears up for summer preparedness in Kochi",
-   "link": "https://www.thehindu.com/news/national/kerala/kwa-gears-up-for-summer-preparedness-in-kochi/article71844376.ece",
-   "summary": "The water utility anticipates a 10–15% rise in drinking water consumption during the summer months",
-   "published": "2026-12-22T11:41:11+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
    "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
    "published": "2026-12-22T11:40:09+00:00",
    "source": "BBC World",
    "category": "world"
-  },
-  {
-   "title": "Patrick Mahomes' 109-yard game exposes Chiefs' struggles in Patriots loss",
-   "link": "https://timesofindia.indiatimes.com/sports/nfl/news/patrick-mahomes-109-yard-nightmare-exposes-a-familiar-kansas-city-chiefs-problem-after-painful-patriots-defeat/articleshow/136944043.cms",
-   "summary": "Kansas City fell 23-20 to New England at home, suffering its third loss in four games. Patrick Mahomes completed 13 of 27 passes for 109 yards, and the Chiefs converted just three of 11 third downs. A holding penalty and…",
-   "published": "2026-12-22T11:40:00+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "Egypt, Morocco in focus as India steps up defence engagement with Africa",
-   "link": "https://timesofindia.indiatimes.com/defence/news/egypt-morocco-in-focus-as-india-steps-up-defence-engagement-with-africa/articleshow/136949011.cms",
-   "summary": "India is expanding defence engagement across Africa through training, maritime cooperation and partnerships focused increasingly on local manufacturing. During Egyptian Defence Minister Ashraf Salem Zaher's December visi…",
-   "published": "2026-12-22T11:36:29+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "I did not say elephant was shot with pellets: Karnataka Forest Minister Ramalinga Reddy",
-   "link": "https://www.thehindu.com/news/national/karnataka/i-did-not-say-elephant-was-shot-with-pellets-karnataka-forest-minister-ramalinga-reddy/article71844599.ece",
-   "summary": "Minister tells Legislative Council that investigation is under way into Kodagu elephant attack that claimed four lives; ₹5 lakh compensation given to each victim’s family",
-   "published": "2026-12-22T11:34:47+00:00",
-   "source": "The Hindu",
-   "category": "india"
   },
   {
    "title": "‘Accountability will be fixed at all levels’: Mines minister Kishan Reddy on Asansol mine accident",
@@ -455,22 +783,6 @@
    "summary": "Netanyahu's remarks, made hours before Eisenkot departed for Florida to meet US President Donald Trump, drew denials from Eisenkot",
    "published": "2026-12-22T11:27:33+00:00",
    "source": "NDTV",
-   "category": "india"
-  },
-  {
-   "title": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
-   "summary": "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies, but rejected the 132nd Constitution Amendment Bill, 2026",
-   "published": "2026-12-22T11:18:33+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "Here are the big stories from Karnataka today",
-   "link": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71844528.ece",
-   "summary": "Welcome to the Karnataka Today newsletter, your guide from The Hindu on the major news stories to follow today. Curated and written by Dhiraj Shetty.",
-   "published": "2026-12-22T11:18:14+00:00",
-   "source": "The Hindu",
    "category": "india"
   },
   {
@@ -514,28 +826,12 @@
    "category": "india"
   },
   {
-   "title": "APSRTC starts daily buses from Bhogapuram airport to Srikakulam and Vizianagaram",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-starts-daily-buses-from-bhogapuram-airport-to-srikakulam-and-vizianagaram/article71844461.ece",
-   "summary": "Two round trips a day will run on each route from the airport’s Aero Express bus bay",
-   "published": "2026-12-22T11:07:11+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
    "title": "'Extraordinary response' as charity raises £13m to save historic estate",
    "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
    "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
    "published": "2026-12-22T11:04:36+00:00",
    "source": "BBC Science",
    "category": "science"
-  },
-  {
-   "title": "'Features unavailable': IMD website faces cyberattacks, seeks NIC help to restore services",
-   "link": "https://timesofindia.indiatimes.com/india/imd-seeks-nic-help-to-restore-services-after-week-of-cyberattacks-on-website/articleshow/136948884.cms",
-   "summary": "The IMD website faced cyberattacks over the past week, leaving some features unavailable to users. Director General Mrutyunjay Mohapatra said the website faced Monday's attack, prompting IMD to seek assistance. IMD conta…",
-   "published": "2026-12-22T11:03:15+00:00",
-   "source": "Times of India",
-   "category": "india"
   },
   {
    "title": "'Empty accusations': Russia denies role in deadly Serbia explosions as US pins blame",
@@ -580,7 +876,7 @@
   {
    "title": "Germany: Two arrested over plot to attack weapons factory",
    "link": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf",
-   "summary": "Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany.",
+   "summary": "Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals.",
    "published": "2026-12-22T10:55:00+00:00",
    "source": "DW",
    "category": "world"
@@ -606,16 +902,8 @@
    "link": "https://www.thehindu.com/news/national/tamil-nadu/environmental-organisation-flags-tamil-nadus-silence-at-nbwl-meeting-on-mekedatu/article71844593.ece",
    "summary": "Meanwhile, Chief Wildlife Warden Rakesh Kumar Dogra told The Hindu that he was not a member of the SC-NBWL’s Standing Committee and had no role in taking the decision",
    "published": "2026-12-22T10:50:43+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "Wildlife panel gives nod to Karnataka's Mekedatu project survey",
-   "link": "https://www.thehindu.com/news/national/karnataka/wildlife-panel-gives-nod-to-karnatakas-mekedatu-project-survey/article71835626.ece",
-   "summary": "The nod comes amid Tamil Nadu’s strong opposition to the project over Cauvery",
-   "published": "2026-12-22T10:49:07+00:00",
-   "source": "The Hindu",
-   "category": "india"
+   "source": "The Hindu – Tamil Nadu",
+   "category": "tamilnadu"
   },
   {
    "title": "Iran vows revenge over 'assassinations' in Iraq",
@@ -634,43 +922,11 @@
    "category": "science"
   },
   {
-   "title": "Gurugram housing society fire incident: Committee will examine reason behind the incident, says CM",
-   "link": "https://www.thehindu.com/news/national/haryana/gurugram-housing-society-fire-incident-committee-will-examine-reason-behind-the-incident-says-cm/article71844641.ece",
-   "summary": "Referring to the fire incident, CM Saini said the entire administration provided assistance in the incident, and the fire was brought under control immediately",
-   "published": "2026-12-22T10:45:22+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "Main shooter in firing outside Ekta Kapoor’s Balaji Telefilms office arrested from Guwahati",
-   "link": "https://www.thehindu.com/news/national/maharashtra/main-shooter-in-firing-outside-ekta-kapoors-balaji-telefilms-office-arrested-from-guwahati/article71844669.ece",
-   "summary": "Himanshu Goswami, the alleged main shooter, was held by a Delhi Police Special Cell team, a week after two men on a motorcycle opened fire outside the Mumbai office",
-   "published": "2026-12-22T10:45:00+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
    "title": "GIFT City's Top 10 Global Capability Centres See 5X Jump In Workforce",
    "link": "https://www.ndtv.com/india-news/gujarats-gift-citys-top-10-global-capability-centres-see-5x-jump-in-workforce-12498834#publisher=newsstand",
    "summary": "The surge comes as India consolidates its position as one of the world's foremost GCC destinations.",
    "published": "2026-12-22T10:44:49+00:00",
    "source": "NDTV",
-   "category": "india"
-  },
-  {
-   "title": "BJP announces Sabarimala protest march in Pandalam amid heavy pilgrim rush",
-   "link": "https://www.thehindu.com/news/national/kerala/bjp-announces-sabarimala-protest-march-in-pandalam-amid-heavy-pilgrim-rush/article71844631.ece",
-   "summary": "BJP Keralam general secretary Anoop Antony says the march to be held on Wednesday (December 23) will be ‘a warning’ to V.D. Satheesan-led UDF government",
-   "published": "2026-12-22T10:43:35+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "Elon Musk, SpaceX distribute shares to millions of US children through Trump Accounts",
-   "link": "https://timesofindia.indiatimes.com/business/international-business/elon-musk-spacex-distribute-shares-to-millions-of-us-children-through-trump-accounts/articleshow/136947231.cms",
-   "summary": "President Donald Trump announced that SpaceX and Elon Musk had deposited two shares into millions of children's accounts. Each contribution was worth more than $300, and the shares were distributed across over nine milli…",
-   "published": "2026-12-22T10:42:58+00:00",
-   "source": "Times of India",
    "category": "india"
   },
   {
@@ -698,14 +954,6 @@
    "category": "india"
   },
   {
-   "title": "Congress using provocative language to create atmosphere of anarchy: Sanjay Jha",
-   "link": "https://www.thehindu.com/news/national/bihar/congress-using-provocative-language-to-create-atmosphere-of-anarchy-sanjay-jha/article71844584.ece",
-   "summary": "The JD(U) national president accused the Congress of inciting violence, referring to MP Praniti Shinde’s remarks on the Chhattisgarh Assembly protest, and backed curbs on OCI cardholders joining protests",
-   "published": "2026-12-22T10:35:16+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
    "title": "UK government borrows less than expected in November",
    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
@@ -714,35 +962,11 @@
    "category": "business"
   },
   {
-   "title": "Gurgaon woman gets Rs 26,000 from Pantaloons over Rs 7 paper bag charge",
-   "link": "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-woman-moves-consumer-commission-after-pantaloons-charges-rs-7-for-a-paper-carry-bag-retailer-held-guilty-of-unfair-trade-practice-and-directed-to-pay-rs-15000-compensation-and-rs-11000-litigation-costs/articleshow/136945265.cms",
-   "summary": "Gurgaon’s consumer commission ordered Pantaloons to refund a customer’s seven-rupee carry bag charge with interest. The customer bought Rs 4,042.40 worth of items at Sector 90 on May 30, 2024. She challenged the fee, but…",
-   "published": "2026-12-22T10:30:00+00:00",
+   "title": "Goa offers Rs 1,155 in flight fare savings, Guwahati and Bhubaneswar follow the list",
+   "link": "https://timesofindia.indiatimes.com/city/goa/goa-leads-domestic-flight-fare-savings-at-rs-1155-while-guwahati-offers-rs-850-and-bhubaneswar-rs-636-shifting-travel-dates-by-up-to-three-days-can-save-a-typical-rs-630-on-newer-routes-and-rs-210-on-metro-routes-when-booking-30-days-ahead-fare-tracker-data-show/articleshow/136947996.cms",
+   "summary": "At 30 days before travel, shifting dates saved travellers more on newer routes than metro routes. Across newer routes, the typical saving was Rs 630, compared with Rs 210 on metro routes. Goa recorded Rs 1,155 savings, w…",
+   "published": "2026-12-22T10:32:04+00:00",
    "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "The year India struck big bargains: What its biggest trade breakthroughs bring to table",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/the-year-india-struck-big-bargains-what-its-biggest-trade-breakthroughs-bring-to-the-table-us-eu-canada/articleshow/136947510.cms",
-   "summary": "India is building a trade network with the US, EU and Canada, opening gains for exporters. The US arrangement still needs a signature but could lower tariffs and ease access. The EU pact adds services opportunities and t…",
-   "published": "2026-12-22T10:29:03+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "China warns US against 'frantic' AI curbs, threatens countermeasures after Congress passes bill",
-   "link": "https://timesofindia.indiatimes.com/world/china/china-warns-us-against-frantic-ai-curbs-threatens-countermeasures-after-congress-passes-chip-bill/articleshow/136947846.cms",
-   "summary": "",
-   "published": "2026-12-22T10:27:24+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "Chhattisgarh Assembly vandalism: Congress leaders meet Governor, seek government dismissal and judicial probe",
-   "link": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-assembly-vandalism-congress-leaders-meet-governor-seek-government-dismissal-and-judicial-probe/article71844567.ece",
-   "summary": "The delegation of former State Ministers Mohan Markam, Shivkumar Dahariya, Premsai Singh Tekam, Satyanarayan Sharma, Ravindra Choubey and Mohammad Akbar submitted a memorandum at Lok Bhavan, alleging vindictive police ac…",
-   "published": "2026-12-22T10:25:12+00:00",
-   "source": "The Hindu",
    "category": "india"
   },
   {
@@ -752,14 +976,6 @@
    "published": "2026-12-22T10:24:45+00:00",
    "source": "Al Jazeera",
    "category": "world"
-  },
-  {
-   "title": "Fraser-McGurk goes into overdrive, smashes fastest century in BBL history",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/big-bash-league/18-balls-to-50-14-more-to-100-jake-fraser-mcgurk-goes-ballistic-scores-fastest-century-in-big-bash-history/articleshow/136947469.cms",
-   "summary": "The Australian batter broke the 12-year-old record held by Perth Scorchers' Craig Simmons, who had scored a 102 off 41 balls against Adelaide Strikers in the 2013-14 season. Simmons had reached his century in 39 balls.",
-   "published": "2026-12-22T10:20:51+00:00",
-   "source": "Times of India",
-   "category": "india"
   },
   {
    "title": "Stock Market Crash, Sensex Today: Sensex Closes 500 Points Lower Amid Mixed Global Cues",
@@ -786,30 +1002,6 @@
    "category": "world"
   },
   {
-   "title": "Former KSHEC member secretary takes exception to Principal Secretary B. Ashok’s assessment of Keralam’s higher education",
-   "link": "https://www.thehindu.com/news/national/kerala/former-kshec-member-secretary-takes-exception-to-principal-secretary-b-ashoks-assessment-of-keralams-higher-education/article71844487.ece",
-   "summary": "Rajan Varughese alleges that ‘an unsubstantiated narrative of failure’ was being constructed to justify privatisation and commercialisation of the sector",
-   "published": "2026-12-22T10:17:36+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
-   "title": "Tricked into ‘one-time’ insurance that billed yearly, man wins back Rs 13.6 lakh",
-   "link": "https://timesofindia.indiatimes.com/legal/news/doctor-pays-rs-13-58-lakh-for-five-insurance-policies-after-being-promised-one-time-payment-later-asked-to-pay-every-year-kolkata-consumer-court-holds-insurer-and-bank-liable-orders-refund-with-rs-50k-compensation/articleshow/136947400.cms",
-   "summary": "A Kolkata consumer commission held Bajaj Allianz Life Insurance and Axis Bank liable for mis-selling five policies to a doctor. It ordered a Rs 13.58 lakh refund with interest, less amounts paid. The doctor said the plan…",
-   "published": "2026-12-22T10:16:54+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "Inside the Bank of Maharashtra cyber fraud: Are bank digital defences strong enough? | Explained",
-   "link": "https://www.thehindu.com/business/inside-the-bank-of-maharashtra-cyber-fraud-are-banks-digital-security-strong-enough-explained/article71844152.ece",
-   "summary": "",
-   "published": "2026-12-22T10:15:08+00:00",
-   "source": "The Hindu",
-   "category": "india"
-  },
-  {
    "title": "Man Utd target Watkins has 'no interest' in Premier League return",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
    "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
@@ -834,6 +1026,14 @@
    "category": "sports"
   },
   {
+   "title": "AI doesn't need to see your screen to guess your phone password. Here's how",
+   "link": "https://timesofindia.indiatimes.com/technology/tech-news/think-your-phone-pin-is-private-ai-may-be-able-to-read-your-fingers/articleshow/136944645.cms",
+   "summary": "",
+   "published": "2026-12-22T10:07:06+00:00",
+   "source": "Times of India",
+   "category": "india"
+  },
+  {
    "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
    "link": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
    "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
@@ -842,28 +1042,12 @@
    "category": "world"
   },
   {
-   "title": "Main Accused In Firing Outside Ekta Kapoor's Office In Mumbai Arrested",
-   "link": "https://www.ndtv.com/india-news/main-accused-in-firing-outside-ekta-kapoors-office-in-mumbai-arrested-12497677#publisher=newsstand",
-   "summary": "According to preliminary information shared by the Rajasthan Police, the firing was allegedly carried out on December 15 at the behest of Rithik Boxer, who is linked to the Lawrence Bishnoi gang",
-   "published": "2026-12-22T09:55:15+00:00",
-   "source": "NDTV",
-   "category": "india"
-  },
-  {
    "title": "Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream",
    "link": "https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf",
    "summary": "Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.",
    "published": "2026-12-22T09:55:00+00:00",
    "source": "DW",
    "category": "world"
-  },
-  {
-   "title": "Parliament Winter Session 2026 LIVE Updates: Minister Piyush Goyal Briefs Lok Sabha On India's Trade Deals Today",
-   "link": "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-gst-bills-banking-reforms-lok-sabha-rajya-sabha-from-trade-deals-to-pm-modis-foreign-visits-parliaments-agenda-12496887#publisher=newsstand",
-   "summary": "Parliament Winter Session 2026 LIVE Updates: Union Commerce and Industry Minister Piyush Goyal highlighted that sensitive agricultural products, including dairy, wheat, rice and poultry, had been protected under the agre…",
-   "published": "2026-12-22T09:53:13+00:00",
-   "source": "NDTV",
-   "category": "india"
   },
   {
    "title": "DVAC conducts searches at former DMK Minister Sakkarapani’s residence in disproportionate assets case",
@@ -888,38 +1072,6 @@
    "published": "2026-12-22T09:50:04+00:00",
    "source": "BBC தமிழ்",
    "category": "tamil"
-  },
-  {
-   "title": "Zelenskyy shares video of '100% effective' FP-7 missile strike on Russian target",
-   "link": "https://timesofindia.indiatimes.com/defence/international/zelenskyy-shares-video-of-100-effective-fp-7-missile-strike-on-russian-target-why-its-important/articleshow/136946733.cms",
-   "summary": "",
-   "published": "2026-12-22T09:49:20+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
-   "title": "Delhi Bus Driver Claims He Hit Accelerator, Not Brake In Crash That Killed 8",
-   "link": "https://www.ndtv.com/delhi-news/sangam-vihar-crash-delhi-bus-driver-claims-he-hit-accelerator-not-brake-in-crash-that-killed-8-12498680#publisher=newsstand",
-   "summary": "The incident took place at 1:08 pm while the bus, carrying around 25 passengers, was travelling from Sangam Vihar towards Lado Sarai and approached a traffic intersection where it was supposed to take a right turn.",
-   "published": "2026-12-22T09:48:19+00:00",
-   "source": "NDTV",
-   "category": "india"
-  },
-  {
-   "title": "They \"Believed Poverty Would Disappear On Its Own\": PM Hits Back At Congress",
-   "link": "https://www.ndtv.com/india-news/they-believed-poverty-would-disappear-on-its-own-pm-modi-hits-back-at-congress-12498249#publisher=newsstand",
-   "summary": "PM Modi said UP and Purvanchal (eastern part of the state, including Varanasi) now had to set bigger development benchmarks and realise their aspirations.",
-   "published": "2026-12-22T09:46:16+00:00",
-   "source": "NDTV",
-   "category": "india"
-  },
-  {
-   "title": "Akhilesh mega counter-offer ahead of UP polls: Rs 40,000 for women, laptops for girls",
-   "link": "https://timesofindia.indiatimes.com/india/akhilesh-yadavs-mega-counter-to-bjps-up-poll-pitch-rs-40000-for-women-laptops-for-girls-more-seats/articleshow/136946108.cms",
-   "summary": "",
-   "published": "2026-12-22T09:43:29+00:00",
-   "source": "Times of India",
-   "category": "india"
   },
   {
    "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
@@ -1010,14 +1162,6 @@
    "category": "world"
   },
   {
-   "title": "'Kya baat kar rahe ho'? Angry Ravi Kishan snaps at oppn in LS - watch",
-   "link": "https://timesofindia.indiatimes.com/india/you-looted-adivasis-the-most-ravi-kishan-tears-into-congress-amid-tribal-rights-showdown-in-lok-sabha/articleshow/136945494.cms",
-   "summary": "",
-   "published": "2026-12-22T09:04:47+00:00",
-   "source": "Times of India",
-   "category": "india"
-  },
-  {
    "title": "How AI is raising cybersecurity risks for digital banking",
    "link": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
    "summary": "Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.",
@@ -1026,28 +1170,12 @@
    "category": "world"
   },
   {
-   "title": "இணை மற்றும் வாழிடம் தேடி 800 கி.மீ. கடந்தும் பயணிக்கும் ஆண் புலி",
-   "link": "https://www.bbc.com/tamil/articles/c6z7738e48njo?at_medium=RSS&at_campaign=rss",
-   "summary": "மகாராஷ்டிர வனப்பகுதியில் இருந்து வெளியேறி ஆந்திர வனத்துறையினரிடம் பிடிபட்ட புலி, ஆந்திராவில் 11 மாதங்கள் சுற்றித் திரிந்த நிலையில் தெலங்கானாவிற்குள் நுழைந்துள்ளது",
-   "published": "2026-12-22T08:54:52+00:00",
-   "source": "BBC தமிழ்",
-   "category": "tamil"
-  },
-  {
    "title": "SpaceX successfully catches booster after Starship rocket launch",
    "link": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
    "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
    "published": "2026-12-22T08:53:39+00:00",
    "source": "BBC Science",
    "category": "science"
-  },
-  {
-   "title": "'His tears would not stop': PM Modi recalls UP CM's emotional speech in Parl as an MP",
-   "link": "https://timesofindia.indiatimes.com/india/his-tears-would-not-stop-pm-modi-recalls-up-cm-yogi-adityanaths-emotional-speech-in-parliament/articleshow/136944832.cms",
-   "summary": "PM Modi recalled Yogi Adityanath’s appeal in Parliament as children died from encephalitis in Uttar Pradesh. He said the disease had become history, crediting statewide healthcare and sanitation efforts. PM Modi cited an…",
-   "published": "2026-12-22T08:36:20+00:00",
-   "source": "Times of India",
-   "category": "india"
   },
   {
    "title": "The German government risks losing the public on foreign policy",
@@ -1098,14 +1226,6 @@
    "category": "sports"
   },
   {
-   "title": "MERS cases confirmed in China: Here’s what you need to know",
-   "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-   "summary": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
-   "published": "2026-12-22T07:55:59+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
-  },
-  {
    "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
    "summary": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
@@ -1130,14 +1250,6 @@
    "category": "tamilnadu"
   },
   {
-   "title": "Famine to hit several areas of South Sudan imminently, experts warn",
-   "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-   "summary": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
-   "published": "2026-12-22T07:43:20+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
-  },
-  {
    "title": "Watch: Vijay promised women’s safety. Did his government deliver? | Focus Tamil Nadu",
    "link": "https://www.thehindu.com/videos/shows/watch-vijay-promised-womens-safety-did-his-government-deliver-focus-tamil-nadu/article71747412.ece",
    "summary": "A woman IAS officer in Tamil Nadu has filed a harassment complaint against the Kallakurichi TVK MLA C. Arul Vignesh. The case has raised questions about Chief Minister Vijay’s commitment to women’s safety and his governm…",
@@ -1150,8 +1262,8 @@
    "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
    "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
    "published": "2026-12-22T07:35:32+00:00",
-   "source": "BBC Africa",
-   "category": "africa"
+   "source": "BBC World",
+   "category": "world"
   },
   {
    "title": "The teenager capped by three countries and tipped to replace Kane",
@@ -1186,14 +1298,6 @@
    "category": "business"
   },
   {
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&at_campaign=rss",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "published": "2026-12-22T07:18:25+00:00",
-   "source": "BBC Sport",
-   "category": "sports"
-  },
-  {
    "title": "Stalin seeks action against those who ‘pressured’ IAS officer to settle harassment complaint against TVK MLA",
    "link": "https://www.thehindu.com/news/national/tamil-nadu/stalin-seeks-action-against-those-who-pressured-ias-officer-to-settle-harassment-complaint-against-tvk-mla/article71750977.ece",
    "summary": "The DMK president said the TVK MLA Arul Vignesh was arrested as the authorities had no other option after the intervention of the Madras High Court and the National Commission for Women.",
@@ -1218,14 +1322,6 @@
    "category": "world"
   },
   {
-   "title": "As the AfD enters power, some in eastern Germany organise to resist",
-   "link": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
-   "summary": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
-   "published": "2026-12-22T07:05:48+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
-  },
-  {
    "title": "Kallakurichi sexual harassment case: Palaniswami calls TVK MLA’s arrest a victory for AIADMK’s sustained agitations",
    "link": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-calls-tvk-kallakurichi-mlas-arrest-a-victory-for-aiadmks-sustained-agitations/article71753633.ece",
    "summary": "",
@@ -1240,14 +1336,6 @@
    "published": "2026-12-22T07:02:34+00:00",
    "source": "The Hindu – Tamil Nadu",
    "category": "tamilnadu"
-  },
-  {
-   "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-   "link": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-   "summary": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
-   "published": "2026-12-22T07:02:18+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
   },
   {
    "title": "Kallakurichi sexual harassment case involving TVK MLA: complete coverage",
@@ -1330,14 +1418,6 @@
    "category": "science"
   },
   {
-   "title": "Why cleaning human waste in Pakistan is a question of caste",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-   "summary": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.",
-   "published": "2026-12-22T06:01:05+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
-  },
-  {
    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
@@ -1362,28 +1442,12 @@
    "category": "tamilnadu"
   },
   {
-   "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-   "link": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-   "summary": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
-   "published": "2026-12-22T05:30:27+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
-  },
-  {
    "title": "Woman IAS officer sexual harassment case: Madras High Court grants bail to TVK MLA",
    "link": "https://www.thehindu.com/news/national/tamil-nadu/district-collector-sexual-harassment-case-madras-high-court-grants-bail-to-tvk-mla/article71820990.ece",
    "summary": "Justice V. Lakshminarayanan directs the accused to stay in Tiruppur town for a period of eight weeks",
    "published": "2026-12-22T05:29:05+00:00",
    "source": "The Hindu – Tamil Nadu",
    "category": "tamilnadu"
-  },
-  {
-   "title": "UN appoints caretaker chief as search for Guterres successor stalls",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-   "summary": "Catherine Pollard will serve as caretaker UN secretary-general from January 1.",
-   "published": "2026-12-22T05:11:45+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
   },
   {
    "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
@@ -1466,20 +1530,20 @@
    "category": "tamil"
   },
   {
-   "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-   "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
-   "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
-   "published": "2026-12-22T01:42:32+00:00",
-   "source": "BBC US & Canada",
-   "category": "americas"
-  },
-  {
    "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
    "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
    "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
    "published": "2026-12-22T01:03:42+00:00",
    "source": "BBC Science",
    "category": "science"
+  },
+  {
+   "title": "Simone Biles and Jonathan Owens’ $1.24 million home sale: Building a legacy beyond sports",
+   "link": "https://timesofindia.indiatimes.com/sports/international-sports/from-foster-care-to-a-1-24-million-home-sale-simone-biles-and-jonathan-owens-build-a-legacy-beyond-sport/articleshow/136935651.cms",
+   "summary": "Simone Biles supports children through long-term mentorship, drawing on her own experience in foster care. Jonathan Owens gives young players in St. Louis a free chance to learn football. Their work includes local progra…",
+   "published": "2026-12-22T00:50:00+00:00",
+   "source": "Times of India",
+   "category": "india"
   },
   {
    "title": "Laundry, shopping or hit the town - how New York parents are using a night of free childcare",
@@ -1714,36 +1778,12 @@
    "category": "world"
   },
   {
-   "title": "T.N. Ministerial team conducts crop damage assessment in Cuddalore, to submit report to CM",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-conducts-crop-damage-assessment-in-cuddalore-to-submit-report-to-cm/article71840228.ece",
-   "summary": "Official sources said Cuddalore district had so far received only 292.92 mm of rainfall against the normal average of 698 mm due to the El Niño impact.",
-   "published": "2026-12-21T17:31:47+00:00",
-   "source": "The Hindu – Tamil Nadu",
-   "category": "tamilnadu"
-  },
-  {
-   "title": "Encroachers must not be provided with alternative accommodation unless they hand over public property voluntarily: Madras High Court",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/encroachers-must-not-be-provided-with-alternative-accommodation-unless-they-hand-over-public-property-voluntarily-madras-high-court/article71842141.ece",
-   "summary": "Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan issue the direction while ordering removal of 2,550 encroachments at the TNUHDB tenements in VOC Nagar, Tondiarpet",
-   "published": "2026-12-21T17:19:05+00:00",
-   "source": "The Hindu – Tamil Nadu",
-   "category": "tamilnadu"
-  },
-  {
    "title": "Greenland's PM says plan made in case he was seized by US",
    "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
    "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
    "published": "2026-12-21T16:47:35+00:00",
    "source": "BBC World",
    "category": "world"
-  },
-  {
-   "title": "Stalin welcomes government’s all-party meeting, cancels DMK meeting",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/stalin-welcomes-governments-all-party-meeting-cancels-dmk-meeting/article71842476.ece",
-   "summary": "He alleges that Vijay has announced the meeting fearing that his allies will participate in the one that was to be convened by the DMK",
-   "published": "2026-12-21T16:09:38+00:00",
-   "source": "The Hindu – Tamil Nadu",
-   "category": "tamilnadu"
   },
   {
    "title": "'She's world class' - Greaves' stock continues to rise",
@@ -2070,16 +2110,16 @@
    "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
    "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
    "published": "2026-12-21T00:27:51+00:00",
-   "source": "BBC World",
-   "category": "world"
+   "source": "BBC Business",
+   "category": "business"
   },
   {
    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
    "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
    "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
    "published": "2026-12-21T00:12:22+00:00",
-   "source": "BBC World",
-   "category": "world"
+   "source": "BBC Asia",
+   "category": "asia"
   },
   {
    "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
