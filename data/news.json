@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-26T22:56:51.407404+00:00",
+ "generated": "2026-12-26T23:24:10.968403+00:00",
  "items": [
+  {
+   "title": "How Europe’s security organisation narrowly avoided a breakdown",
+   "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+   "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+   "published": "2026-12-26T23:05:52+00:00",
+   "source": "Al Jazeera",
+   "category": "world"
+  },
+  {
+   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "published": "2026-12-26T23:03:13+00:00",
+   "source": "BBC World",
+   "category": "world"
+  },
+  {
+   "title": "'You have to think to change something' - Maresca on Donnarumma error",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in…",
+   "published": "2026-12-26T23:02:03+00:00",
+   "source": "BBC Sport",
+   "category": "sports"
+  },
   {
    "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
    "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
@@ -538,14 +562,6 @@
    "category": "india"
   },
   {
-   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-   "published": "2026-12-26T18:27:47+00:00",
-   "source": "BBC World",
-   "category": "world"
-  },
-  {
    "title": "Samajwadi Party Announces 3 Candidates For UP Legislative Council Polls",
    "link": "https://www.ndtv.com/india-news/uttar-pradesh-samajwadi-party-announces-candidates-for-mlc-elections-12515583#publisher=newsstand",
    "summary": "The selection reflects the BJP's effort to recalibrate caste and regional representation in Uttar Pradesh's Upper House as it works to consolidate its social coalition in the state.",
@@ -682,6 +698,14 @@
    "category": "india"
   },
   {
+   "title": "Easy loans, endless debt",
+   "link": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
+   "summary": "Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, hig…",
+   "published": "2026-12-26T17:51:50+00:00",
+   "source": "The Hindu",
+   "category": "india"
+  },
+  {
    "title": "Jarange hints at Mumbai agitation, says his fight is for Marathas from across Maharashtra",
    "link": "https://www.thehindu.com/news/national/maharashtra/jarange-hints-at-mumbai-agitation-says-his-fight-is-for-marathas-from-across-maharashtra/article71859660.ece",
    "summary": "A team of local officials visited Patoda in Beed district, where Manoj Jarane has been on an indefinite hunger strike since December 19, to hold talks with him, but the activist rejected their draft proposal",
@@ -802,8 +826,8 @@
    "category": "india"
   },
   {
-   "title": "Two women killed in Riyadh as Yemen fighting escalates",
-   "link": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+   "title": "2 women killed in Riyadh as Yemen fighting escalates",
+   "link": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
    "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.",
    "published": "2026-12-26T17:20:00+00:00",
    "source": "DW",
@@ -894,8 +918,8 @@
    "link": "https://www.thehindu.com/news/national/tamil-nadu/residents-corporation-come-together-to-make-garbage-free-streets-in-vellore-town/article71859150.ece",
    "summary": "At present, around 240 tonnes of waste is generated in Vellore town, covering 60 wards in all four zones every day",
    "published": "2026-12-26T16:55:55+00:00",
-   "source": "The Hindu",
-   "category": "india"
+   "source": "The Hindu – Tamil Nadu",
+   "category": "tamilnadu"
   },
   {
    "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
@@ -1290,14 +1314,6 @@
    "category": "tamilnadu"
   },
   {
-   "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-   "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-   "summary": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
-   "published": "2026-12-26T13:13:59+00:00",
-   "source": "Al Jazeera",
-   "category": "world"
-  },
-  {
    "title": "58 years later, AI uncovers Chinese nuclear test flash in Apollo 8 photo",
    "link": "https://timesofindia.indiatimes.com/technology/tech-news/claude-spots-likely-chinese-nuclear-test-in-58-year-old-apollo-8-photo-anthropic-researcher-nitarshan-rajkumar-says-this-may-be-the-only-public-photo-of-a/articleshow/137063007.cms",
    "summary": "Decades after Apollo 8's December 1968 mission, an AI-assisted review has surfaced a tiny flash that may correspond to China's Lop Nur nuclear test. Seismic records place the test at 07:30 UTC, and researchers estimate t…",
@@ -1480,14 +1496,6 @@
    "published": "2026-12-26T08:47:56+00:00",
    "source": "The Hindu – Tamil Nadu",
    "category": "tamilnadu"
-  },
-  {
-   "title": "Why Donnarumma is struggling - and what Man City should do",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-   "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-   "published": "2026-12-26T08:28:00+00:00",
-   "source": "BBC Sport",
-   "category": "sports"
   },
   {
    "title": "Fire at retirement home in Brazil leaves several dead",
@@ -2040,14 +2048,6 @@
    "published": "2026-12-24T02:24:17+00:00",
    "source": "BBC Science",
    "category": "science"
-  },
-  {
-   "title": "Steinmeier: German democracy 'stronger than some believe'",
-   "link": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
-   "summary": "In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is \"stronger\" than some might think.",
-   "published": "2026-12-23T23:04:00+00:00",
-   "source": "DW",
-   "category": "world"
   }
  ]
 }
